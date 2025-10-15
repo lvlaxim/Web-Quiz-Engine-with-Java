@@ -1,0 +1,50 @@
+type: edu
+files:
+  - name: src/engine/WebQuizEngine.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: src/api/dto/QuizDto.java
+    visible: true
+    learner_created: false
+  - name: src/api/dto/QuizCreatingDto.java
+    visible: true
+    learner_created: false
+  - name: src/engine/mapper/QuizMapper.java
+    visible: true
+    learner_created: false
+  - name: src/engine/repository/QuizRepository.java
+    visible: true
+    learner_created: false
+  - name: src/api/dto/AnswerCheckResponse.java
+    visible: true
+    learner_created: false
+  - name: src/engine/service/QuizService.java
+    visible: true
+    learner_created: false
+  - name: src/engine/service/AnswerChecker.java
+    visible: true
+    learner_created: false
+  - name: src/engine/model/Quiz.java
+    visible: true
+    learner_created: false
+  - name: src/api/controller/QuizController.java
+    visible: true
+    learner_created: false
+  - name: src/api/dto/AnswerCheckRequest.java
+    visible: true
+    learner_created: false
+  - name: test/tests/WebQuizEngineTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/91/stages/507/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 08 Oct 2025 15:16:26 UTC"
+record: 4
